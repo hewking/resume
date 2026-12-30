@@ -1,553 +1,104 @@
 <!doctype html>
-<html>
+<html lang="zh-CN">
 <head>
-<meta charset='UTF-8'><meta name='viewport' content='width=device-width initial-scale=1'>
-<title>前端简历</title><link href='https://fonts.loli.net/css?family=Open+Sans:400italic,700italic,700,400&subset=latin,latin-ext' rel='stylesheet' type='text/css' /><style type='text/css'>html {overflow-x: initial !important;}:root { --bg-color: #ffffff; --text-color: #333333; --select-text-bg-color: #B5D6FC; --select-text-font-color: auto; --monospace: "Lucida Console",Consolas,"Courier",monospace; --title-bar-height: 20px; }
-.mac-os-11 { --title-bar-height: 28px; }
-html { font-size: 14px; background-color: var(--bg-color); color: var(--text-color); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
-body { margin: 0px; padding: 0px; height: auto; inset: 0px; font-size: 1rem; line-height: 1.42857143; overflow-x: hidden; background-image: inherit; background-size: inherit; background-attachment: inherit; background-origin: inherit; background-clip: inherit; background-color: inherit; tab-size: 4; background-position: inherit; background-repeat: inherit; }
-iframe { margin: auto; }
-a.url { word-break: break-all; }
-a:active, a:hover { outline: 0px; }
-.in-text-selection, ::selection { text-shadow: none; background: var(--select-text-bg-color); color: var(--select-text-font-color); }
-#write { margin: 0px auto; height: auto; width: inherit; word-break: normal; word-wrap: break-word; position: relative; white-space: normal; overflow-x: visible; padding-top: 36px; }
-#write.first-line-indent p { text-indent: 2em; }
-#write.first-line-indent li p, #write.first-line-indent p * { text-indent: 0px; }
-#write.first-line-indent li { margin-left: 2em; }
-.for-image #write { padding-left: 8px; padding-right: 8px; }
-body.typora-export { padding-left: 30px; padding-right: 30px; }
-.typora-export .footnote-line, .typora-export li, .typora-export p { white-space: pre-wrap; }
-.typora-export .task-list-item input { pointer-events: none; }
-@media screen and (max-width: 500px) {
-  body.typora-export { padding-left: 0px; padding-right: 0px; }
-  #write { padding-left: 20px; padding-right: 20px; }
-  .CodeMirror-sizer { margin-left: 0px !important; }
-  .CodeMirror-gutters { display: none !important; }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程剑豪 · 高级客户端工程师</title>
+<meta name="description" content="程剑豪的技术简历。11 年研发经验，专注 Android、React Native、React 和跨端工程。">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e34;--muted:#50656b;--accent:#006b60;--line:#d6e1df}
+body{margin:0;background:#edf2f0;color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:940px;margin:36px auto;padding:48px 64px;background:white;border-top:6px solid var(--accent);box-shadow:0 6px 32px #102d3010}
+header,article>div,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+h1{font-size:42px;letter-spacing:.06em;line-height:1.3}
+.role{color:var(--accent);font-size:19px;font-weight:600;margin-top:5px}
+a{color:var(--accent);text-underline-offset:4px}
+.pdf{background:var(--accent);color:white;text-decoration:none;padding:9px 18px;border-radius:6px;font-size:15px}
+.pdf:hover{background:#00483f}
+nav{justify-content:flex-start;gap:4px 22px;font-size:15px;margin:17px 0}
+p,li{color:var(--muted)}
+h2{font-size:19px;margin:28px 0 15px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--accent)}
+h2 small{font:600 11px system-ui;letter-spacing:.14em;margin-left:12px;color:var(--muted)}
+h3{font-size:17px}
+time,.date{font-size:14px;font-variant-numeric:tabular-nums;color:var(--muted)}
+article+article{margin-top:20px}
+article p,ul{margin:5px 0 0}
+ul{padding-left:1.25em}
+li::marker{color:var(--accent)}
+strong{color:var(--ink)}
+@media screen and (max-width:720px){
+main{margin:0;padding:26px 20px;box-shadow:none}
+h1{font-size:32px}.role{font-size:16px}
+.pdf{font-size:14px;padding:7px 12px}
+article>div{display:grid;gap:1px}nav{gap:5px 14px}
+}
+@page{size:A4;margin:14mm 16mm}
+@media print{
+body{background:white;font-size:10.5pt;line-height:1.55}
+main{margin:0;padding:14px 0 0;border-width:4px;box-shadow:none}
+h1{font-size:26pt}.role{font-size:13pt}
+nav{margin:9px 0;font-size:10pt}
+.pdf{display:none}
+h2{font-size:13pt;margin:16px 0 9px;padding-bottom:3px}
+h3{font-size:11pt}
+.date,time{font-size:9.5pt}
+article+article{margin-top:11px}
+article p,ul{margin-top:3px}
+article{break-inside:avoid}
 }
-#write li > figure:last-child { margin-bottom: 0.5rem; }
-#write ol, #write ul { position: relative; }
-img { max-width: 100%; vertical-align: middle; image-orientation: from-image; }
-button, input, select, textarea { color: inherit; font-family: inherit; font-size: inherit; font-style: inherit; font-variant-caps: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; }
-input[type="checkbox"], input[type="radio"] { line-height: normal; padding: 0px; }
-*, ::after, ::before { box-sizing: border-box; }
-#write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write p, #write pre { width: inherit; }
-#write h1, #write h2, #write h3, #write h4, #write h5, #write h6, #write p { position: relative; }
-p { line-height: inherit; }
-h1, h2, h3, h4, h5, h6 { break-after: avoid-page; break-inside: avoid; orphans: 4; }
-p { orphans: 4; }
-h1 { font-size: 2rem; }
-h2 { font-size: 1.8rem; }
-h3 { font-size: 1.6rem; }
-h4 { font-size: 1.4rem; }
-h5 { font-size: 1.2rem; }
-h6 { font-size: 1rem; }
-.md-math-block, .md-rawblock, h1, h2, h3, h4, h5, h6, p { margin-top: 1rem; margin-bottom: 1rem; }
-.hidden { display: none; }
-.md-blockmeta { color: rgb(204, 204, 204); font-weight: 700; font-style: italic; }
-a { cursor: pointer; }
-sup.md-footnote { padding: 2px 4px; background-color: rgba(238, 238, 238, 0.7); color: rgb(85, 85, 85); border-radius: 4px; cursor: pointer; }
-sup.md-footnote a, sup.md-footnote a:hover { color: inherit; text-transform: inherit; text-decoration: inherit; }
-#write input[type="checkbox"] { cursor: pointer; width: inherit; height: inherit; }
-figure { overflow-x: auto; margin: 1.2em 0px; max-width: calc(100% + 16px); padding: 0px; }
-figure > table { margin: 0px; }
-tr { break-inside: avoid; break-after: auto; }
-thead { display: table-header-group; }
-table { border-collapse: collapse; border-spacing: 0px; width: 100%; overflow: auto; break-inside: auto; text-align: left; }
-table.md-table td { min-width: 32px; }
-.CodeMirror-gutters { border-right-width: 0px; background-color: inherit; }
-.CodeMirror-linenumber { }
-.CodeMirror { text-align: left; }
-.CodeMirror-placeholder { opacity: 0.3; }
-.CodeMirror pre { padding: 0px 4px; }
-.CodeMirror-lines { padding: 0px; }
-div.hr:focus { cursor: none; }
-#write pre { white-space: pre-wrap; }
-#write.fences-no-line-wrapping pre { white-space: pre; }
-#write pre.ty-contain-cm { white-space: normal; }
-.CodeMirror-gutters { margin-right: 4px; }
-.md-fences { font-size: 0.9rem; display: block; break-inside: avoid; text-align: left; overflow: visible; white-space: pre; background-image: inherit; background-size: inherit; background-attachment: inherit; background-origin: inherit; background-clip: inherit; background-color: inherit; position: relative !important; background-position: inherit; background-repeat: inherit; }
-.md-diagram-panel { width: 100%; margin-top: 10px; text-align: center; padding-top: 0px; padding-bottom: 8px; overflow-x: auto; }
-#write .md-fences.mock-cm { white-space: pre-wrap; }
-.md-fences.md-fences-with-lineno { padding-left: 0px; }
-#write.fences-no-line-wrapping .md-fences.mock-cm { white-space: pre; overflow-x: auto; }
-.md-fences.mock-cm.md-fences-with-lineno { padding-left: 8px; }
-.CodeMirror-line, twitterwidget { break-inside: avoid; }
-.footnotes { opacity: 0.8; font-size: 0.9rem; margin-top: 1em; margin-bottom: 1em; }
-.footnotes + .footnotes { margin-top: 0px; }
-.md-reset { margin: 0px; padding: 0px; border: 0px; outline: 0px; vertical-align: top; text-decoration: none; text-shadow: none; float: none; position: static; width: auto; height: auto; white-space: nowrap; cursor: inherit; line-height: normal; font-weight: 400; text-align: left; box-sizing: content-box; direction: ltr; background-position: 0px 0px; }
-li div { padding-top: 0px; }
-blockquote { margin: 1rem 0px; }
-li .mathjax-block, li p { margin: 0.5rem 0px; }
-li blockquote { margin: 1rem 0px; }
-li { margin: 0px; position: relative; }
-blockquote > :last-child { margin-bottom: 0px; }
-blockquote > :first-child, li > :first-child { margin-top: 0px; }
-.footnotes-area { color: rgb(136, 136, 136); margin-top: 0.714rem; padding-bottom: 0.143rem; white-space: normal; }
-#write .footnote-line { white-space: pre-wrap; }
-@media print {
-  body, html { border: 1px solid transparent; height: 99%; break-after: avoid; break-before: avoid; font-variant-ligatures: no-common-ligatures; }
-  #write { margin-top: 0px; padding-top: 0px; border-color: transparent !important; }
-  .typora-export * { print-color-adjust: exact; }
-  .typora-export #write { break-after: avoid; }
-  .typora-export #write::after { height: 0px; }
-  .is-mac table { break-inside: avoid; }
-}
-.footnote-line { margin-top: 0.714em; font-size: 0.7em; }
-a img, img a { cursor: pointer; }
-pre.md-meta-block { font-size: 0.8rem; min-height: 0.8rem; white-space: pre-wrap; background-color: rgb(204, 204, 204); display: block; overflow-x: hidden; }
-p > .md-image:only-child:not(.md-img-error) img, p > img:only-child { display: block; margin: auto; }
-#write.first-line-indent p > .md-image:only-child:not(.md-img-error) img { left: -2em; position: relative; }
-p > .md-image:only-child { display: inline-block; width: 100%; }
-#write .MathJax_Display { margin: 0.8em 0px 0px; }
-.md-math-block { width: 100%; }
-.md-math-block:not(:empty)::after { display: none; }
-.MathJax_ref { fill: currentcolor; }
-[contenteditable="true"]:active, [contenteditable="true"]:focus, [contenteditable="false"]:active, [contenteditable="false"]:focus { outline: 0px; box-shadow: none; }
-.md-task-list-item { position: relative; list-style-type: none; }
-.task-list-item.md-task-list-item { padding-left: 0px; }
-.md-task-list-item > input { position: absolute; top: 0px; left: 0px; margin-left: -1.2em; margin-top: calc(1em - 10px); border: none; }
-.math { font-size: 1rem; }
-.md-toc { min-height: 3.58rem; position: relative; font-size: 0.9rem; border-radius: 10px; }
-.md-toc-content { position: relative; margin-left: 0px; }
-.md-toc-content::after, .md-toc::after { display: none; }
-.md-toc-item { display: block; color: rgb(65, 131, 196); }
-.md-toc-item a { text-decoration: none; }
-.md-toc-inner:hover { text-decoration: underline; }
-.md-toc-inner { display: inline-block; cursor: pointer; }
-.md-toc-h1 .md-toc-inner { margin-left: 0px; font-weight: 700; }
-.md-toc-h2 .md-toc-inner { margin-left: 2em; }
-.md-toc-h3 .md-toc-inner { margin-left: 4em; }
-.md-toc-h4 .md-toc-inner { margin-left: 6em; }
-.md-toc-h5 .md-toc-inner { margin-left: 8em; }
-.md-toc-h6 .md-toc-inner { margin-left: 10em; }
-@media screen and (max-width: 48em) {
-  .md-toc-h3 .md-toc-inner { margin-left: 3.5em; }
-  .md-toc-h4 .md-toc-inner { margin-left: 5em; }
-  .md-toc-h5 .md-toc-inner { margin-left: 6.5em; }
-  .md-toc-h6 .md-toc-inner { margin-left: 8em; }
-}
-a.md-toc-inner { font-size: inherit; font-style: inherit; font-weight: inherit; line-height: inherit; }
-.footnote-line a:not(.reversefootnote) { color: inherit; }
-.md-attr { display: none; }
-.md-fn-count::after { content: "."; }
-code, pre, samp, tt { font-family: var(--monospace); }
-kbd { margin: 0px 0.1em; padding: 0.1em 0.6em; font-size: 0.8em; color: rgb(36, 39, 41); background-color: rgb(255, 255, 255); border: 1px solid rgb(173, 179, 185); border-radius: 3px; box-shadow: rgba(12, 13, 14, 0.2) 0px 1px 0px, rgb(255, 255, 255) 0px 0px 0px 2px inset; white-space: nowrap; vertical-align: middle; }
-.md-comment { color: rgb(162, 127, 3); opacity: 0.8; font-family: var(--monospace); }
-code { text-align: left; }
-a.md-print-anchor { white-space: pre !important; border: none !important; display: inline-block !important; position: absolute !important; width: 1px !important; right: 0px !important; outline: 0px !important; text-shadow: initial !important; background-position: 0px 0px !important; }
-.md-inline-math .MathJax_SVG .noError { display: none !important; }
-.html-for-mac .inline-math-svg .MathJax_SVG { vertical-align: 0.2px; }
-.md-math-block .MathJax_SVG_Display { text-align: center; margin: 0px; position: relative; text-indent: 0px; max-width: none; max-height: none; min-height: 0px; min-width: 100%; width: auto; overflow-y: hidden; display: block !important; }
-.MathJax_SVG_Display, .md-inline-math .MathJax_SVG_Display { width: auto; margin: inherit; display: inline-block !important; }
-.MathJax_SVG .MJX-monospace { font-family: var(--monospace); }
-.MathJax_SVG .MJX-sans-serif { font-family: sans-serif; }
-.MathJax_SVG { display: inline; font-style: normal; font-weight: 400; line-height: normal; zoom: 90%; text-indent: 0px; text-align: left; text-transform: none; letter-spacing: normal; word-spacing: normal; word-wrap: normal; white-space: nowrap; float: none; direction: ltr; max-width: none; max-height: none; min-width: 0px; min-height: 0px; border: 0px; padding: 0px; margin: 0px; }
-.MathJax_SVG * { transition: none 0s ease 0s; }
-.MathJax_SVG_Display svg { vertical-align: middle !important; margin-bottom: 0px !important; margin-top: 0px !important; }
-.os-windows.monocolor-emoji .md-emoji { font-family: "Segoe UI Symbol", sans-serif; }
-.md-diagram-panel > svg { max-width: 100%; }
-[lang="flow"] svg, [lang="mermaid"] svg { max-width: 100%; height: auto; }
-[lang="mermaid"] .node text { font-size: 1rem; }
-table tr th { border-bottom-width: 0px; }
-video { max-width: 100%; display: block; margin: 0px auto; }
-iframe { max-width: 100%; width: 100%; border: none; }
-.highlight td, .highlight tr { border: 0px; }
-mark { background-color: rgb(255, 255, 0); color: rgb(0, 0, 0); }
-.md-html-inline .md-plain, .md-html-inline strong, mark .md-inline-math, mark strong { color: inherit; }
-mark .md-meta { color: rgb(0, 0, 0); opacity: 0.3 !important; }
-@media print {
-  .typora-export h1, .typora-export h2, .typora-export h3, .typora-export h4, .typora-export h5, .typora-export h6 { break-inside: avoid; }
-}
-.md-diagram-panel .messageText { stroke: none !important; }
-.md-diagram-panel .start-state { fill: var(--node-fill); }
-.md-diagram-panel .edgeLabel rect { opacity: 1 !important; }
-.md-require-zoom-fix foreignObject { font-size: var(--mermaid-font-zoom); }
-
-
-:root {
-    --side-bar-bg-color: #fafafa;
-    --control-text-color: #777;
-}
-
-@include-when-export url(https://fonts.loli.net/css?family=Open+Sans:400italic,700italic,700,400&subset=latin,latin-ext);
-
-/* open-sans-regular - latin-ext_latin */
-  /* open-sans-italic - latin-ext_latin */
-    /* open-sans-700 - latin-ext_latin */
-    /* open-sans-700italic - latin-ext_latin */
-  html {
-    font-size: 16px;
-}
-
-body {
-    font-family: "Open Sans","Clear Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color: rgb(51, 51, 51);
-    line-height: 1.6;
-}
-
-#write {
-    max-width: 860px;
-  	margin: 0 auto;
-  	padding: 30px;
-    padding-bottom: 100px;
-}
-
-@media only screen and (min-width: 1400px) {
-	#write {
-		max-width: 1024px;
-	}
-}
-
-@media only screen and (min-width: 1800px) {
-	#write {
-		max-width: 1200px;
-	}
-}
-
-#write > ul:first-child,
-#write > ol:first-child{
-    margin-top: 30px;
-}
-
-a {
-    color: #4183C4;
-}
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    position: relative;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-    font-weight: bold;
-    line-height: 1.4;
-    cursor: text;
-}
-h1:hover a.anchor,
-h2:hover a.anchor,
-h3:hover a.anchor,
-h4:hover a.anchor,
-h5:hover a.anchor,
-h6:hover a.anchor {
-    text-decoration: none;
-}
-h1 tt,
-h1 code {
-    font-size: inherit;
-}
-h2 tt,
-h2 code {
-    font-size: inherit;
-}
-h3 tt,
-h3 code {
-    font-size: inherit;
-}
-h4 tt,
-h4 code {
-    font-size: inherit;
-}
-h5 tt,
-h5 code {
-    font-size: inherit;
-}
-h6 tt,
-h6 code {
-    font-size: inherit;
-}
-h1 {
-    font-size: 2.25em;
-    line-height: 1.2;
-    border-bottom: 1px solid #eee;
-}
-h2 {
-    font-size: 1.75em;
-    line-height: 1.225;
-    border-bottom: 1px solid #eee;
-}
-
-/*@media print {
-    .typora-export h1,
-    .typora-export h2 {
-        border-bottom: none;
-        padding-bottom: initial;
-    }
-
-    .typora-export h1::after,
-    .typora-export h2::after {
-        content: "";
-        display: block;
-        height: 100px;
-        margin-top: -96px;
-        border-top: 1px solid #eee;
-    }
-}*/
-
-h3 {
-    font-size: 1.5em;
-    line-height: 1.43;
-}
-h4 {
-    font-size: 1.25em;
-}
-h5 {
-    font-size: 1em;
-}
-h6 {
-   font-size: 1em;
-    color: #777;
-}
-p,
-blockquote,
-ul,
-ol,
-dl,
-table{
-    margin: 0.8em 0;
-}
-li>ol,
-li>ul {
-    margin: 0 0;
-}
-hr {
-    height: 2px;
-    padding: 0;
-    margin: 16px 0;
-    background-color: #e7e7e7;
-    border: 0 none;
-    overflow: hidden;
-    box-sizing: content-box;
-}
-
-li p.first {
-    display: inline-block;
-}
-ul,
-ol {
-    padding-left: 30px;
-}
-ul:first-child,
-ol:first-child {
-    margin-top: 0;
-}
-ul:last-child,
-ol:last-child {
-    margin-bottom: 0;
-}
-blockquote {
-    border-left: 4px solid #dfe2e5;
-    padding: 0 15px;
-    color: #777777;
-}
-blockquote blockquote {
-    padding-right: 0;
-}
-table {
-    padding: 0;
-    word-break: initial;
-}
-table tr {
-    border-top: 1px solid #dfe2e5;
-    margin: 0;
-    padding: 0;
-}
-table tr:nth-child(2n),
-thead {
-    background-color: #f8f8f8;
-}
-table th {
-    font-weight: bold;
-    border: 1px solid #dfe2e5;
-    border-bottom: 0;
-    margin: 0;
-    padding: 6px 13px;
-}
-table td {
-    border: 1px solid #dfe2e5;
-    margin: 0;
-    padding: 6px 13px;
-}
-table th:first-child,
-table td:first-child {
-    margin-top: 0;
-}
-table th:last-child,
-table td:last-child {
-    margin-bottom: 0;
-}
-
-.CodeMirror-lines {
-    padding-left: 4px;
-}
-
-.code-tooltip {
-    box-shadow: 0 1px 1px 0 rgba(0,28,36,.3);
-    border-top: 1px solid #eef2f2;
-}
-
-.md-fences,
-code,
-tt {
-    border: 1px solid #e7eaed;
-    background-color: #f8f8f8;
-    border-radius: 3px;
-    padding: 0;
-    padding: 2px 4px 0px 4px;
-    font-size: 0.9em;
-}
-
-code {
-    background-color: #f3f4f4;
-    padding: 0 2px 0 2px;
-}
-
-.md-fences {
-    margin-bottom: 15px;
-    margin-top: 15px;
-    padding-top: 8px;
-    padding-bottom: 6px;
-}
-
-
-.md-task-list-item > input {
-  margin-left: -1.3em;
-}
-
-@media print {
-    html {
-        font-size: 13px;
-    }
-    table,
-    pre {
-        page-break-inside: avoid;
-    }
-    pre {
-        word-wrap: break-word;
-    }
-}
-
-.md-fences {
-	background-color: #f8f8f8;
-}
-#write pre.md-meta-block {
-	padding: 1rem;
-    font-size: 85%;
-    line-height: 1.45;
-    background-color: #f7f7f7;
-    border: 0;
-    border-radius: 3px;
-    color: #777777;
-    margin-top: 0 !important;
-}
-
-.mathjax-block>.code-tooltip {
-	bottom: .375rem;
-}
-
-.md-mathjax-midline {
-    background: #fafafa;
-}
-
-#write>h3.md-focus:before{
-	left: -1.5625rem;
-	top: .375rem;
-}
-#write>h4.md-focus:before{
-	left: -1.5625rem;
-	top: .285714286rem;
-}
-#write>h5.md-focus:before{
-	left: -1.5625rem;
-	top: .285714286rem;
-}
-#write>h6.md-focus:before{
-	left: -1.5625rem;
-	top: .285714286rem;
-}
-.md-image>.md-meta {
-    /*border: 1px solid #ddd;*/
-    border-radius: 3px;
-    padding: 2px 0px 0px 4px;
-    font-size: 0.9em;
-    color: inherit;
-}
-
-.md-tag {
-    color: #a7a7a7;
-    opacity: 1;
-}
-
-.md-toc { 
-    margin-top:20px;
-    padding-bottom:20px;
-}
-
-.sidebar-tabs {
-    border-bottom: none;
-}
-
-#typora-quick-open {
-    border: 1px solid #ddd;
-    background-color: #f8f8f8;
-}
-
-#typora-quick-open-item {
-    background-color: #FAFAFA;
-    border-color: #FEFEFE #e5e5e5 #e5e5e5 #eee;
-    border-style: solid;
-    border-width: 1px;
-}
-
-/** focus mode */
-.on-focus-mode blockquote {
-    border-left-color: rgba(85, 85, 85, 0.12);
-}
-
-header, .context-menu, .megamenu-content, footer{
-    font-family: "Segoe UI", "Arial", sans-serif;
-}
-
-.file-node-content:hover .file-node-icon,
-.file-node-content:hover .file-node-open-state{
-    visibility: visible;
-}
-
-.mac-seamless-mode #typora-sidebar {
-    background-color: #fafafa;
-    background-color: var(--side-bar-bg-color);
-}
-
-.md-lang {
-    color: #b4654d;
-}
-
-.html-for-mac .context-menu {
-    --item-hover-bg-color: #E6F0FE;
-}
-
-#md-notification .btn {
-    border: 0;
-}
-
-.dropdown-menu .divider {
-    border-color: #e5e5e5;
-}
-
-.ty-preferences .window-content {
-    background-color: #fafafa;
-}
-
-.ty-preferences .nav-group-item.active {
-    color: white;
-    background: #999;
-}
-
- :root {--mermaid-font-zoom:1em ;} 
 </style>
 </head>
-<body class='typora-export'>
-<div id='write'  class=''><h1><a name="程剑豪-font-size4简历7年工作经验font" class="md-header-anchor"></a><span>程剑豪 </span><font size=4><span>简历(7年工作经验)</span></font></h1><p><strong><span>Phone</span></strong><span> : 132 6555 4661 | </span><strong><span>Email</span></strong><span> : </span><a href='mailto:cjhcoder@qq.com' target='_blank' class='url'>cjhcoder@qq.com</a><span> | </span><strong><span>GitHub</span></strong><span> : </span><a href='http://www.github.com/hewking' target='_blank' class='url'>www.github.com/hewking</a></p><h2><a name="自我介绍" class="md-header-anchor"></a><span>自我介绍</span></h2><p><span>7年开发经验，有大型大前端跨端项目开发经验，包括React Native, Electron, Flutter 跨端开发，且拥有架构和基础设施建设的能力。技术栈包括Java,Kotlin,JavaScript,TypeScript,Dart等，能够高效高质量开发移动端，Web端应用，同时也掌握后端开发能力，拥有较强的学习能力，思维活跃热衷接触新兴技术。</span></p><h2><a name="专业技能" class="md-header-anchor"></a><span>专业技能</span></h2><ul><li><span>熟悉Java,Kotlin,JavaScript,TypeScript等编程语言</span></li><li><span>熟悉常用算法和数据结构，有良好的计算机基础</span></li><li><span>熟悉React Native, Electron 跨端开发，有大型大前端项目的开发经验</span></li><li><span>熟悉应用架构设计，React 高性能编程及调优</span></li><li><span>熟悉Android 性能监控，构建工具Gradle及插件开发</span></li><li><span>熟悉React 和底层原理及其生态，react-router, redux等</span></li><li><span>熟悉前端工程化，熟悉webpack，babel</span></li></ul><h2><a name="工作经历" class="md-header-anchor"></a><span>工作经历</span></h2><h3><a name="深圳丰巢科技" class="md-header-anchor"></a><span>深圳丰巢科技</span></h3><p><span>2020.6 - 至今 高级研发工程师</span></p><p><span>主要负责移动端基础组件的开发，性能监控，基础工具库，应用重构优化保障应用技术栈更新等。</span></p><ul><li><span>负责建设Android 端埋点工具</span><code>bee</code><span>，实现无痕埋点，接入公司多款App，配合建设公司数据平台。开发截图上报工具，实现自动标记埋点，提高埋点效率。项目接入之后不断维护需求进行bee的迭代开发，与业务线开发进行对接指导，成功使公司埋点平台</span><code>黄金眼</code><span>进行有效的数据分析，辅助业务方和产品进行业务决策。</span></li><li><span>开发基础工具库</span><code>koscrew</code><span> ，集成了常用的kotlin 相关工具类包括一些拓展方法，SpannableString 拓展类，动画，coroutine 工具类,AAC 拓展， 组件封装等，优先提供</span><code>DSL</code><span> API使用,完善文档和技术分享，接入各App 之后有效提升开发效率，通过使用工具库实现同类功能有效提升效率50% 以上，并且稳定性可维护性优势明显。</span></li><li><span>开发性能监控工具 </span><code>radar-apm</code><span>， 实现应用启动耗时，慢方法，网络监控，包体积优化，png图片压缩等。并搭建了一套统一的gradle插件开发平台，能够简洁易用的方式编写gradle 插件，屏蔽了底层的操作细节，提高插件开发效率。对各个监控模块进行拆分到不同module中，方便分模块接入并且统一实现了存储和上报模块。</span></li><li><span>使用kotlin 重构丰巢App 主要在基础架构和首页寄件等主要业务，减少三分之一代码量，使用</span><em><span>ViewModel</span></em><span> 和</span><em><span>LiveData</span></em><span>, </span><em><span>Paging3</span></em><span> 等</span><em><span>AAC</span></em><span>组件采用</span><em><span>MVVM</span></em><span> 架构模式，提升开发效率和业务稳定性。</span></li><li><span>参与建设Native 地图与Web融合框架，在丰蜜网格地图中进行实践。将WebView与Native地图组件叠加在一起，解决了 WebView 与 Native 地图在同一页面内布局困难的问题，与使用H5地图相比首屏地图数据加载提升</span><code>30%</code><span>以上，地图操作体验明显好于H5地图，动画效果也更为流畅，目前线上运行稳定，Crash 率低于 0.1‰。</span></li><li><span>维护和开发丰巢管家和丰巢App及其他业务线产品新业务，例如别墅柜，信报柜等业务开发</span></li><li><span>支持应用统一与h5的交互框架</span><code>jsBridge</code><span>，支持丰巢商城的开发</span></li></ul><h3><a name="深圳来星网络科技" class="md-header-anchor"></a><span>深圳来星网络科技</span></h3><p><span>2018.7 — 2020.6 高级移动端开发工程师</span></p><p><span>负责GuildChat的开发，带三人小组，专注于应用架构设计和核心模块IM的开发以及钱包开发，同时实现基础组件的开发，保证App高性能，高可用。</span></p><p><span>后续开发了桌面和Web版，使用Electron结合</span><em><span>next.js</span></em><span>进行开发，采用</span><em><span>ant-design</span></em><span> 作为基础组件，并在此基础之上封装基于项目规范的基础组件。在桌面版本开发的同时，团队决定舍弃网易云信而自研IM 服务，并在桌面端和移动端统一进行迁移，客户端实现IM sdk， 在sdk 的开发中设计应用架构完成了消息收发API和存储高效的支持了移动端和桌面端IM的开发。</span></p><h4><a name="guildchat-移动端" class="md-header-anchor"></a><span>GuildChat 移动端</span></h4><p><span>GuildChat采用</span><em><span>React Native</span></em><span>开发，核心功能包括IM，浏览器和数字货币钱包。基于IM的实现，通过聊天，转账，发红包等业务场景,还有浏览器使用Dapp对钱包形成闭环。ETH,TRON,BTC及其上的Token均得到完整功能支持, 整个项目通过</span><em><span>lerna</span></em><span> 采用</span><em><span>monorepo</span></em><span>架构的开发模式。</span></p><p><span>技术栈: </span><em><span>react  / rematch / antd / react-native / typescript / Apollo GraphQL/ node/ monorepo</span></em></p><ul><li><span>参与产品需求设计，对交互和功能设计提出自己的构思，包括消息的交互，视频录制，语音播放，国际化，SVG支持等。</span></li><li><span>基础组件建设, 包括列表封装实现下拉刷新上拉加载，结合业务自动加载等，图库选择，拍照和视频录制，消息键盘输入框，Emoji和表情选择，通用的导航栏，头像，按钮，对话框，分享等组件并提供详细Demo和文档接入。</span></li><li><span>封装高阶组件和Hooks, 包括导航处理</span><em><span>withAndroidBack</span></em><span>, </span><em><span>useStorage</span></em><span>，</span><em><span>useUserInfo</span></em><span>,</span><em><span>useCountDown</span></em><span>等，还有工具类的开发例如缓存管理等。</span></li><li><span>技术选型和预研以及技术难点的攻关例如聊天页面的性能优化和消息的拉取, 消息的存储和拉取, 消息数据库迁移，优化后聊天页面性能加载速度和流畅度均大幅度提升</span><em><span>50%</span></em><span>以上，个别功能如贴图的发送提升极大。</span></li><li><span>拆分应用架构，提取公共组件和业务到公共包中，通过lerna实现</span><code>monorepo</code><span>的方式同时在桌面端和移动端进行依赖，组件化管理，</span></li><li><span>RN与原生的交互，和原生支持库开发, 包括Toast, 应用更新,图库,定位数据获取等</span></li></ul><h4><a name="guildchat-桌面和web端" class="md-header-anchor"></a><span>GuildChat 桌面和Web端</span></h4><p><span>技术栈: </span><em><span>react  / rematch /antd/ next.js /electron/ typescript / Apollo GraphQL/ sass</span></em></p><ul><li><span>参与IM SDK 的设计开发，基于</span><em><span>Socket.IO</span></em><span>, </span><em><span>GraphQL</span></em><span> 进行消息的收发，分别提供两套消息接口，完成消息的收发和存储模块，支持多端在线，扫码登录可踢出等功能，提供完整的单元测试覆盖绝大部分场景和接入文档。</span></li><li><span>基于</span><em><span>antd</span></em><span>实现基础组件库，与设计师合作实现常用的设计规范的组件，按钮，弹窗，搜索框，输入框，列表项，头像等组件。可基于简单参数配置提供全局一致的组件，大幅度提高开发效率</span></li><li><span>项目技术选型和预研，sass 的支持和主题切换等</span></li></ul><h3><a name="深圳红鸟网络科技" class="md-header-anchor"></a><span>深圳红鸟网络科技</span></h3><p><span>2017/2—2018.2 Android 开发工程师</span></p><p><span>负责恐龙谷的开发。实现核心模块IM的开发，封装基础组件。基于基础框架的完善快速完成新业务，在项目迭代过程中实现短视频等新业务，保证项目线上稳定运行。</span></p><h4><a name="恐龙谷" class="md-header-anchor"></a><span>恐龙谷</span></h4><ul><li><span>接入网易云信，实现完整IM功能，包括消息发送，消息接收，存储，拉取，撤回，转发等功能，语音和视频消息的播放缓存等。</span></li><li><span>设计IM应用架构，对消息和视图进行分离，通过反射的方式对消息类型进行分类，实现消息的类型化，方便类型拓展。</span></li><li><span>实现视频聊天和语音聊天功能，支持消息悬浮窗，可达到9人同时在线视频聊天。</span></li><li><span>开发基础组件库和自定义View 朋友圈九宫格，各种消息类型，Sticker等</span></li><li><span>应用性能监控，崩溃统计等, 图片库，网络库，日志等常用组件的封装</span></li></ul><h3><a name="深圳多新哆技术公司" class="md-header-anchor"></a><span>深圳多新哆技术公司</span></h3><p><span>2015/7—2017.1 Android 开发工程师</span></p><p><span>负责多哚VR的核心开发，包括视频和游戏的下载管理，以及VR视频播放器的开发。与其它VR团队合作完成与VR盒子的交互，使其拥有良好的用户体验。</span></p><h4><a name="多哚vr" class="md-header-anchor"></a><span>多哚VR</span></h4><ul><li><span>负责App的架构设计和核心模块视频和游戏的下载管理。</span></li><li><span>VR视频播放器以及DLNA投屏。</span></li><li><span>与Unity VR的交互以及VR盒子的交互。</span></li></ul><h2><a name="教育经历" class="md-header-anchor"></a><span>教育经历</span></h2><ul><li><span>2012.10—2015.6  天津大学(CET-4)     本科  计算机信息管理</span></li></ul></div>
+<body>
+<main>
+<header>
+<div><h1>程剑豪</h1><p class="role">高级客户端工程师 · 11 年研发经验</p></div>
+<a class="pdf" href="resume.pdf" download>下载 PDF ↓</a>
+</header>
+<nav aria-label="联系方式"><a href="mailto:cjhcoder@qq.com">cjhcoder@qq.com</a><a href="https://github.com/hewking">github.com/hewking</a></nav>
+<p>专注 Android 原生与 React Native 跨端开发，做过数字钱包、DeFi、即时通信和物流应用。曾带领三人小组开发跨端产品，也为多款 App 建设性能监控、数据采集和构建工具。</p>
+<section>
+<h2>工作经历<small>EXPERIENCE</small></h2>
+<article>
+<div><h3>国际 Web3 团队 · 客户端开发</h3><span class="date">最近一段经历 · 远程 1 年半</span></div>
+<p>参与数字钱包与 DeFi 产品开发。在以中文协作为主的研发小组工作，跨团队沟通使用英文。</p>
+</article>
+<article>
+<div><h3>深圳丰巢科技 · 高级研发工程师</h3><span class="date">2020 年 6 月加入</span></div>
+<ul>
+<li>用 Kotlin 和 MVVM 重构丰巢 App 基础架构、首页与寄件流程，相关代码量减少约 <strong>1/3</strong>。</li>
+<li>参与开发原生地图与 WebView 混合框架，解决同屏布局问题。相比 H5 地图，首屏地图数据加载速度提升 <strong>30% 以上</strong>。</li>
+<li>开发 radar-apm，将启动耗时、慢方法和网络监控拆成独立模块，统一数据存储与上报，并搭建 Gradle 插件开发平台。</li>
+<li>开发 Android 无痕埋点工具 bee，在多款 App 中接入，配套截图上报工具支持自动标记埋点。</li>
+</ul>
+</article>
+<article>
+<div><h3>深圳来星网络科技 · 高级移动端开发工程师</h3><span class="date">2018.07 – 2020.06</span></div>
+<ul>
+<li>带领三人小组开发 GuildChat，将即时通信、数字钱包和 DApp 浏览器集成到 React Native 应用，支持 ETH、TRON、BTC 等资产及聊天内转账。</li>
+<li>参与自研 IM SDK，使用 Socket.IO 和 GraphQL 实现消息收发与存储，支持多端在线和扫码登录。优化消息拉取及聊天页面渲染。</li>
+<li>使用 Electron 和 Next.js 开发桌面及 Web 客户端，通过 Lerna 管理共享业务包与组件库。</li>
+</ul>
+</article>
+<article>
+<div><h3>深圳红鸟网络科技 · Android 开发工程师</h3><span class="date">2017.02 – 2018.02</span></div>
+<p>负责恐龙谷即时通信模块，分离消息模型与视图，支持多种消息类型、音视频缓存和最多 9 人同时视频通话。</p>
+</article>
+<article>
+<div><h3>深圳多新哆技术公司 · Android 开发工程师</h3><span class="date">2015.07 – 2017.01</span></div>
+<p>开发多哚 VR 的视频播放器、下载管理和 DLNA 投屏功能，完成与 Unity 及 VR 盒子的交互。</p>
+</article>
+</section>
+<section>
+<h2>技术与实践<small>ENGINEERING</small></h2>
+<p><strong>客户端与跨端</strong>　Kotlin、Java、TypeScript、React Native、React、Electron、Flutter</p>
+<p><strong>AI 辅助开发</strong>　日常使用 Codex，通过 AGENTS.md 维护项目约定，用 Skills 复用开发流程，借助 MCP 连接外部工具。个人项目包括日程与任务管理助手、投资研究助手。</p>
+</section>
+<section>
+<h2>教育经历<small>EDUCATION</small></h2>
+<article><div><h3>天津大学 · 计算机信息管理本科</h3><span class="date">2012.10 – 2015.06</span></div></article>
+</section>
+</main>
 </body>
 </html>
